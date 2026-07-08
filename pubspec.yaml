@@ -1,0 +1,16 @@
+name: meesho_care
+description: Meesho Care — internal employee support platform (prototype).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Uncomment when wiring the Google Sheets backend (see GOOGLE_SHEETS_BACKEND.md):
+  # http: ^1.2.0
+
+flutter:
+  uses-material-design: true
